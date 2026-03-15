@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RapidFlow Drain & Plumbing | Dallas Emergency Plumber & Drain Cleaning</title>
+  <!-- META / SEO -->
+  <meta name="description" content="RapidFlow Drain & Plumbing: 24/7 emergency plumber in Dallas. Expert drain cleaning, sewer repair, water heater repair. Fast, local, trusted. Get a free quote.">
+  <meta name="keywords" content="drain cleaning, emergency plumber, plumbing services near me, sewer repair, water heater repair, Dallas plumber">
+  <meta name="author" content="RapidFlow Plumbing">
+  <!-- Open Graph -->
+  <meta property="og:title" content="RapidFlow Drain & Plumbing | Dallas Plumbing Pros">
+  <meta property="og:description" content="24/7 emergency plumbing & drain cleaning in Dallas. Call now!">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.rapidflowplumbing.com">
+  <!-- Favicon (simple) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%230072e5'%3E%3Cpath d='M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z'/%3E%3C/svg%3E">
+  <!-- Styles -->
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; }
+    body { background: #fafafa; color: #1e293b; line-height: 1.5; }
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+    /* utility */
+    .btn { display: inline-block; background: #0072e5; color: white; font-weight: 600; padding: 12px 28px; border-radius: 40px; text-decoration: none; border: none; cursor: pointer; transition: 0.2s; box-shadow: 0 4px 8px rgba(0,114,229,0.2); font-size: 1rem; }
+    .btn:hover { background: #005bb5; transform: scale(1.02); }
+    .btn-secondary { background: white; color: #0072e5; border: 2px solid #0072e5; box-shadow: none; }
+    .btn-secondary:hover { background: #e6f0ff; }
+    .section { padding: 70px 0; }
+    .section-title { font-size: 2.2rem; font-weight: 700; margin-bottom: 1.5rem; color: #0f172a; position: relative; }
+    .section-title:after { content: ''; display: block; width: 80px; height: 4px; background: #0072e5; margin-top: 12px; border-radius: 2px; }
+    /* header / nav */
+    .top-bar { background: #0f172a; color: white; padding: 10px 0; font-weight: 500; }
+    .top-bar .container { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+    .top-bar a { color: white; text-decoration: none; margin-right: 20px; }
+    .top-bar .emergency-phone { background: #dc2626; padding: 4px 16px; border-radius: 30px; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; }
+    nav { background: white; box-shadow: 0 4px 12px rgba(0,0,0,0.05); position: sticky; top:0; z-index:100; }
+    nav .container { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; padding: 14px 24px; }
+    .logo { font-size: 1.9rem; font-weight: 800; color: #0f172a; text-decoration: none; }
+    .logo span { color: #0072e5; }
+    .nav-links { display: flex; gap: 28px; font-weight: 600; }
+    .nav-links a { text-decoration: none; color: #1e293b; transition: 0.2s; }
+    .nav-links a:hover { color: #0072e5; }
+    /* hero */
+    .hero { background: linear-gradient(135deg, #0b1f33 0%, #1e3a5f 100%); color: white; padding: 80px 0; }
+    .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+    .hero h1 { font-size: 3.2rem; font-weight: 800; line-height: 1.2; margin-bottom: 20px; }
+    .hero p { font-size: 1.3rem; opacity: 0.9; margin-bottom: 30px; }
+    .hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; }
+    .hero .btn { box-shadow: 0 8px 18px rgba(0,0,0,0.3); }
+    .emergency-badge { background: #dc2626; display: inline-block; padding: 8px 24px; border-radius: 60px; font-weight: 700; margin-bottom: 20px; }
+    /* service cards */
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 25px; margin: 40px 0; }
+    .service-card { background: white; border-radius: 24px; padding: 30px 20px; text-align: center; box-shadow: 0 8px 20px rgba(0,0,0,0.04); transition: 0.2s; text-decoration: none; color: inherit; display: block; border: 1px solid #eef2f6; }
+    .service-card:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(0,114,229,0.1); border-color: #0072e5; }
+    .service-icon { font-size: 3rem; margin-bottom: 15px; }
+    .service-card h3 { font-size: 1.3rem; }
+    /* why us / features */
+    .features-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 30px; margin-top: 30px; }
+    .feature { background: white; padding: 30px; border-radius: 30px; box-shadow: 0 6px 14px rgba(0,0,0,0.02); }
+    /* testimonials */
+    .testimonial-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 25px; }
+    .testimonial-card { background: white; padding: 30px; border-radius: 24px; border:1px solid #e2e8f0; }
+    .stars { color: #fbbf24; font-size: 1.4rem; letter-spacing: 3px; margin: 8px 0; }
+    /* contact / cta */
+    .cta-banner { background: #0072e5; color: white; border-radius: 40px; padding: 40px 50px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; margin: 40px 0; }
+    .contact-form { background: white; border-radius: 32px; padding: 40px; box-shadow: 0 20px 30px rgba(0,0,0,0.05); }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .form-grid input, .form-grid textarea, .form-grid select { width: 100%; padding: 16px; border-radius: 30px; border: 1px solid #cbd5e1; font-size: 1rem; }
+    .form-grid textarea { grid-column: span 2; }
+    /* footer */
+    footer { background: #0f172a; color: #cbd5e1; padding: 60px 0 30px; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 30px; }
+    .footer-grid a { color: #cbd5e1; text-decoration: none; display: block; margin: 8px 0; }
+    .footer-grid a:hover { color: white; }
+    /* service area badges */
+    .area-badges { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0; }
+    .area-badge { background: #e6f0ff; color: #0072e5; padding: 8px 20px; border-radius: 40px; font-weight: 500; }
+    /* individual service pages mock (hidden sections toggled via dummy links) - we show all for demo */
+    .service-page-demo { background: white; border-radius: 32px; padding: 40px; margin: 40px 0; border: 1px solid #e2e8f0; }
+    .faq-item { border-bottom: 1px solid #e2e8f0; padding: 18px 0; }
+    .faq-question { font-weight: 700; font-size: 1.2rem; }
+    .process-steps { display: flex; gap: 20px; flex-wrap: wrap; margin: 30px 0; }
+    .step { background: #f1f5f9; border-radius: 60px; padding: 12px 28px; font-weight: 600; }
+    /* page specific */
+    .page-header { background: #eef2f6; padding: 30px 0; margin-bottom: 30px; }
+    .hidden { display: none; }
+    /* responsive */
+    @media (max-width: 800px) {
+      .hero-grid { grid-template-columns: 1fr; text-align: center; }
+      .nav-links { display: none; } /* simplified: we keep but could add hamburger, but fine for demo */
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .features-grid { grid-template-columns: 1fr; }
+      .form-grid { grid-template-columns: 1fr; }
+      .form-grid textarea { grid-column: span 1; }
+    }
+    /* page navigation dummy */
+    .page-indicator { background: #f1f5f9; padding: 8px 16px; border-radius: 30px; display: inline-block; margin-bottom: 20px; font-weight: 600; }
+  </style>
+  <!-- Schema LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Plumber",
+    "name": "RapidFlow Drain & Plumbing",
+    "image": "https://www.rapidflowplumbing.com/logo.png",
+    "telephone": "+12145550198",
+    "email": "service@rapidflowplumbing.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Main St Suite 100",
+      "addressLocality": "Dallas",
+      "addressRegion": "TX",
+      "postalCode": "75201",
+      "addressCountry": "US"
+    },
+    "openingHours": "Mo-Su 00:00-23:59",
+    "url": "https://www.rapidflowplumbing.com",
+    "priceRange": "$$",
+    "areaServed": ["Dallas","Fort Worth","Arlington","Plano","Irving"],
+    "sameAs": [
+      "https://www.facebook.com/rapidflowplumbing"
+    ]
+  }
+  </script>
+</head>
+<body>
+<!-- top bar -->
+<div class="top-bar">
+  <div class="container">
+    <div>📞 <a href="tel:+12145550198">(214) 555-0198</a>  | ✉️ <a href="mailto:service@rapidflowplumbing.com">service@rapidflowplumbing.com</a></div>
+    <div class="emergency-phone">🚨 24/7 EMERGENCY: <a href="tel:+12145550198" style="color:white; text-decoration:underline;">(214) 555-0198</a></div>
+  </div>
+</div>
+<!-- navigation -->
+<nav>
+  <div class="container">
+    <a href="#" class="logo" onclick="showPage('home'); return false;">RapidFlow<span>™</span></a>
+    <div class="nav-links">
+      <a href="#" onclick="showPage('home'); return false;">Home</a>
+      <a href="#" onclick="showPage('about'); return false;">About</a>
+      <a href="#" onclick="showPage('services'); return false;">Services</a>
+      <a href="#" onclick="showPage('testimonials'); return false;">Testimonials</a>
+      <a href="#" onclick="showPage('areas'); return false;">Areas</a>
+      <a href="#" onclick="showPage('blog'); return false;">Blog</a>
+      <a href="#" onclick="showPage('contact'); return false;">Contact</a>
+    </div>
+    <a href="#" onclick="showPage('contact'); return false;" class="btn" style="padding:10px 24px;">Get Quote</a>
+  </div>
+</nav>
+
+<!-- PAGE CONTAINER: all pages as divs, we'll show/hide with JS -->
+<div id="home-page">
+  <!-- HOME PAGE (hero, etc) -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <span class="emergency-badge">🔧 24/7 Emergency Service</span>
+        <h1>Fast & Reliable Drain & Plumbing in Dallas</h1>
+        <p>Emergency plumber, drain cleaning, sewer repair — we’re here when you need us. Same-day service, upfront pricing.</p>
+        <div class="hero-buttons">
+          <a href="tel:+12145550198" class="btn">📞 Call Now (214) 555-0198</a>
+          <a href="#" onclick="showPage('contact'); return false;" class="btn btn-secondary">Request Appointment</a>
+        </div>
+        <div style="margin-top:30px;">⭐ Trusted by 500+ Dallas homeowners  |  ⏱️ 30-min response</div>
+      </div>
+      <div style="background: rgba(255,255,255,0.1); border-radius: 40px; padding:20px; text-align:center;">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='220' viewBox='0 0 300 220' fill='%23ffffff'%3E%3Cpath d='M150 30c-35 0-65 25-72 58l-10 4c-23 0-42 19-42 42 0 20 14 37 33 41l6 1c0 2-1 5-1 8 0 23 19 42 42 42h88c23 0 42-19 42-42 0-3-1-6-2-9 18-6 30-22 30-41 0-23-18-42-40-42-8-28-35-49-66-49z' opacity='0.2'/%3E%3C/svg%3E" style="width:100%; max-width:300px;" alt="plumbing illustration">
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Overview -->
+  <section class="container section" id="services">
+    <h2 class="section-title">Our Plumbing Services</h2>
+    <div class="services-grid">
+      <a href="#" onclick="showServicePage('drain-cleaning'); return false;" class="service-card"><div class="service-icon">🧼</div><h3>Drain Cleaning</h3><p>Clogged sinks, tubs, hydro-jetting</p></a>
+      <a href="#" onclick="showServicePage('emergency-plumbing'); return false;" class="service-card"><div class="service-icon">⚡</div><h3>Emergency Plumbing</h3><p>24/7 burst pipes, leaks, backups</p></a>
+      <a href="#" onclick="showServicePage('sewer-repair'); return false;" class="service-card"><div class="service-icon">🔧</div><h3>Sewer Line Repair</h3><p>Trenchless & traditional repair</p></a>
+      <a href="#" onclick="showServicePage('water-heater'); return false;" class="service-card"><div class="service-icon">🔥</div><h3>Water Heater Repair</h3><p>Tank & tankless, installation</p></a>
+      <a href="#" onclick="showServicePage('leak-detection'); return false;" class="service-card"><div class="service-icon">🔍</div><h3>Leak Detection</h3><p>Hidden leaks, slab leaks</p></a>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="container section">
+    <h2 class="section-title">Why Choose RapidFlow?</h2>
+    <div class="features-grid">
+      <div class="feature"><span style="font-size:2.5rem;">⭐</span><h3 style="margin:10px 0;">Local Dallas Pros</h3><p>Family-owned, serving DFW for 15+ years.</p></div>
+      <div class="feature"><span style="font-size:2.5rem;">🚀</span><h3 style="margin:10px 0;">Same‑day service</h3><p>Fast arrival, often within 1 hour.</p></div>
+      <div class="feature"><span style="font-size:2.5rem;">💰</span><h3 style="margin:10px 0;">Upfront pricing</h3><p>No hidden fees, free estimates.</p></div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="container section" id="testimonials">
+    <h2 class="section-title">Customer Reviews</h2>
+    <div class="testimonial-grid">
+      <div class="testimonial-card"><p>“Unclogged my main drain in 20 mins on a Sunday. True lifesaver!”</p><div class="stars">★★★★★</div><strong>– Linda M., Dallas</strong></div>
+      <div class="testimonial-card"><p>“Fixed my water heater same day. Fair price and very professional.”</p><div class="stars">★★★★★</div><strong>– Robert K., Plano</strong></div>
+      <div class="testimonial-card"><p>“They found a hidden slab leak without destroying my floor. Amazing.”</p><div class="stars">★★★★★</div><strong>– Patricia W., Irving</strong></div>
+      <div class="testimonial-card"><p>“Best plumber in Dallas. Sewer line repair was quick and clean.”</p><div class="stars">★★★★★</div><strong>– James T., Richardson</strong></div>
+    </div>
+  </section>
+
+  <!-- Service Areas + Emergency Banner -->
+  <section class="container section" id="areas">
+    <div class="cta-banner">
+      <div><h3 style="font-size:2rem;">🚨 Pipe burst? We’re standing by 24/7</h3><p style="font-size:1.3rem;">Call now for emergency dispatch</p></div>
+      <a href="tel:+12145550198" class="btn btn-secondary" style="font-size:1.5rem; padding:16px 36px;">📞 (214) 555-0198</a>
+    </div>
+    <h2 class="section-title">Service Areas</h2>
+    <div class="area-badges">
+      <span class="area-badge">Dallas</span><span class="area-badge">Fort Worth</span><span class="area-badge">Arlington</span><span class="area-badge">Plano</span>
+      <span class="area-badge">Irving</span><span class="area-badge">Garland</span><span class="area-badge">Mesquite</span><span class="area-badge">Richardson</span>
+    </div>
+  </section>
+</div> <!-- end home-page -->
+
+<!-- About page -->
+<div id="about-page" class="hidden">
+  <div class="page-header"><div class="container"><h1>About RapidFlow Drain & Plumbing</h1></div></div>
+  <section class="container section">
+    <div style="display:flex; flex-wrap:wrap; gap:40px;">
+      <div style="flex:2;"><h2>Your Local Dallas Plumbers</h2><p>Since 2008, RapidFlow has provided top-rated plumbing services to Dallas and surrounding areas. We’re a family-owned business with a mission: honest, fast, and professional service. All our plumbers are licensed, background-checked, and trained in the latest techniques.</p><p>We believe in transparent pricing, no overtime surprises, and standing behind our work with a 100% satisfaction guarantee. Whether it’s a minor leak or a major sewer backup, we treat your home like our own.</p><div style="margin-top:30px;"><span style="background:#dc2626; color:white; padding:10px 25px; border-radius:40px;">🏆 5-Star Rated on Google & Yelp</span></div></div>
+      <div style="flex:1; background:#f1f5f9; border-radius:32px; padding:30px;"><h3>📋 Company credentials</h3><ul style="list-style-type:none;"><li>✓ Licensed · TMPL 12345</li><li>✓ Insured · $2M liability</li><li>✓ BBB accredited A+</li><li>✓ EPA WaterSense partner</li></ul></div>
+    </div>
+  </section>
+</div>
+
+<!-- Services main page (listing) -->
+<div id="services-page" class="hidden">
+  <div class="page-header"><div class="container"><h1>Our Plumbing Services in Dallas</h1></div></div>
+  <section class="container section">
+    <div class="services-grid" style="grid-template-columns:repeat(auto-fit, minmax(240px,1fr));">
+      <a href="#" onclick="showServicePage('drain-cleaning'); return false;" class="service-card"><div class="service-icon">🧼</div><h3>Drain Cleaning</h3><p>Clogged sinks, tubs, hydro-jetting</p></a>
+      <a href="#" onclick="showServicePage('emergency-plumbing'); return false;" class="service-card"><div class="service-icon">⚡</div><h3>Emergency Plumbing</h3><p>24/7 burst pipes, leaks, backups</p></a>
+      <a href="#" onclick="showServicePage('sewer-repair'); return false;" class="service-card"><div class="service-icon">🔧</div><h3>Sewer Line Repair</h3><p>Trenchless & traditional repair</p></a>
+      <a href="#" onclick="showServicePage('water-heater'); return false;" class="service-card"><div class="service-icon">🔥</div><h3>Water Heater Repair</h3><p>Tank & tankless, installation</p></a>
+      <a href="#" onclick="showServicePage('leak-detection'); return false;" class="service-card"><div class="service-icon">🔍</div><h3>Leak Detection</h3><p>Hidden leaks, slab leaks</p></a>
+    </div>
+  </section>
+</div>
+
+<!-- Testimonials page -->
+<div id="testimonials-page" class="hidden">
+  <div class="page-header"><div class="container"><h1>Customer Reviews</h1></div></div>
+  <section class="container section">
+    <div class="testimonial-grid">
+      <div class="testimonial-card"><p>“Unclogged my main drain in 20 mins on a Sunday. True lifesaver!”</p><div class="stars">★★★★★</div><strong>– Linda M., Dallas</strong></div>
+      <div class="testimonial-card"><p>“Fixed my water heater same day. Fair price and very professional.”</p><div class="stars">★★★★★</div><strong>– Robert K., Plano</strong></div>
+      <div class="testimonial-card"><p>“They found a hidden slab leak without destroying my floor. Amazing.”</p><div class="stars">★★★★★</div><strong>– Patricia W., Irving</strong></div>
+      <div class="testimonial-card"><p>“Best plumber in Dallas. Sewer line repair was quick and clean.”</p><div class="stars">★★★★★</div><strong>– James T., Richardson</strong></div>
+      <div class="testimonial-card"><p>“Responded within 30 min on Christmas Eve. Heroes!”</p><div class="stars">★★★★★</div><strong>– Carla M., Dallas</strong></div>
+    </div>
+  </section>
+</div>
+
+<!-- Areas page -->
+<div id="areas-page" class="hidden">
+  <div class="page-header"><div class="container"><h1>Service Areas</h1></div></div>
+  <section class="container section">
+    <p>We proudly serve Dallas–Fort Worth metroplex, including:</p>
+    <div class="area-badges" style="margin:30px 0;">
+      <span class="area-badge">Dallas</span><span class="area-badge">Fort Worth</span><span class="area-badge">Arlington</span><span class="area-badge">Plano</span>
+      <span class="area-badge">Irving</span><span class="area-badge">Garland</span><span class="area-badge">Mesquite</span><span class="area-badge">Richardson</span>
+      <span class="area-badge">McKinney</span><span class="area-badge">Frisco</span><span class="area-badge">Carrollton</span><span class="area-badge">Denton</span>
+    </div>
+    <p>Not sure if we come to your area? Give us a call — we likely do!</p>
+  </section>
+</div>
+
+<!-- Blog page -->
+<div id="blog-page" class="hidden">
+  <div class="page-header"><div class="container"><h1>Plumbing Blog & Tips</h1></div></div>
+  <section class="container section">
+    <div class="services-grid" style="grid-template-columns:repeat(3,1fr);">
+      <div class="service-card" style="text-align:left;"><h3>Signs Your Drain Is Clogged</h3><p>Gurgling sounds, slow water, odors. Don’t wait until backup. Learn what to look for and when to call.</p><span style="color:#0072e5;">Read more →</span></div>
+      <div class="service-card" style="text-align:left;"><h3>When to Call an Emergency Plumber</h3><p>Burst pipes, sewage backup, no water – call immediately. We explain the difference between urgent and routine.</p><span style="color:#0072e5;">Read more →</span></div>
+      <div class="service-card" style="text-align:left;"><h3>How to Prevent Sewer Line Damage</h3><p>Avoid grease, flush only toilet paper, tree root barriers. Simple maintenance tips to avoid costly repairs.</p><span style="color:#0072e5;">Read more →</span></div>
+    </div>
+  </section>
+</div>
+
+<!-- Contact page -->
+<div id="contact-page" class="hidden">
+  <div class="page-header"><div class="container"><h1>Contact RapidFlow</h1></div></div>
+  <section class="container section">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:30px;">
+      <div><h2>Get a free estimate</h2><p>Call, email, or fill out the form. We typically respond within 30 minutes.</p><p style="margin:25px 0;">📞 <strong><a href="tel:+12145550198">(214) 555-0198</a></strong><br>✉️ service@rapidflowplumbing.com<br>📍 123 Main St, Dallas, TX 75201</p><div style="background:#f1f5f9;padding:20px;border-radius:32px;"><h3>Business hours</h3><p>24/7 Emergency: always open<br>Regular service: Mon-Fri 8am-6pm</p></div></div>
+      <div class="contact-form">
+        <h3>Send a message</h3>
+        <form class="form-grid" onsubmit="event.preventDefault(); alert('Thank you! A plumber will contact you shortly.');">
+          <input type="text" placeholder="Full name" required>
+          <input type="tel" placeholder="Phone number" required>
+          <input type="email" placeholder="Email address">
+          <select><option>Drain cleaning</option><option>Emergency</option><option>Sewer repair</option><option>Water heater</option><option>Leak detection</option></select>
+          <textarea rows="3" placeholder="Tell us about the issue..."></textarea>
+          <button type="submit" class="btn" style="grid-column: span 2;">Send request</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- Individual service pages (5) -->
+<div id="drain-cleaning-page" class="hidden">
+  <div class="page-header"><div class="container"><h1>Drain Cleaning Services</h1></div></div>
+  <section class="container"><div class="service-page-demo"><h2>🧼 Professional Drain Cleaning</h2><p>Clogged sink, shower, or floor drain? Our professional drain cleaning uses hydro-jetting and augers to clear even stubborn blockages.</p><h3>✔️ Benefits</h3><p>Prevents backups, eliminates odors, extends pipe life.</p><h3>⚙️ Process</h3><div class="process-steps"><span class="step">1. Camera inspection</span><span class="step">2. Clearing clog</span><span class="step">3. Flush & check</span></div><h3>❓ FAQ</h3><div class="faq-item"><div class="faq-question">How often should drains be cleaned?</div><p>Every 1-2 years or if slow.</p></div><div class="faq-item"><div class="faq-question">Do you use chemicals?</div><p>No, we use mechanical methods.</p></div><a href="#" onclick="showPage('contact'); return false;" class="btn">Request drain cleaning →</a></div></section>
+</div>
+<div id="emergency-plumbing-page" class="hidden"><div class="page-header"><div class="container"><h1>Emergency Plumbing</h1></div></div><section class="container"><div class="service-page-demo"><h2>⚡ 24/7 Emergency Plumbing</h2><p>Rapid response for burst pipes, major leaks, overflowing toilets. We arrive within 1 hour.</p><h3>✔️ Benefits</h3><p>Stop water damage, restore service fast.</p><h3>⚙️ Process</h3><div class="process-steps"><span class="step">1. Call & dispatch</span><span class="step">2. Shut off / assess</span><span class="step">3. Repair & cleanup</span></div><div class="faq-item"><div class="faq-question">Is emergency service more expensive?</div><p>Flat rate, no surprise fees.</p></div><a href="tel:+12145550198" class="btn">Call emergency line</a></div></section></div>
+<div id="sewer-repair-page" class="hidden"><div class="page-header"><div class="container"><h1>Sewer Line Repair</h1></div></div><section class="container"><div class="service-page-demo"><h2>🔧 Sewer Line Repair</h2><p>Trenchless or traditional sewer repair. Camera inspection included.</p><div class="process-steps"><span class="step">Inspect</span><span class="step">Trenchless if possible</span><span class="step">Restore</span></div><a href="#" onclick="showPage('contact'); return false;" class="btn">Get sewer quote</a></div></section></div>
+<div id="water-heater-page" class="hidden"><div class="page-header"><div class="container"><h1>Water Heater Repair</h1></div></div><section class="container"><div class="service-page-demo"><h2>🔥 Water Heater Repair & Installation</h2><p>Rapid repair for tank & tankless water heaters. Installation too.</p><div class="faq-item"><div class="faq-question">No hot water?</div><p>We diagnose quickly.</p></div><a href="#" onclick="showPage('contact'); return false;" class="btn">Book water heater service</a></div></section></div>
+<div id="leak-detection-page" class="hidden"><div class="page-header"><div class="container"><h1>Leak Detection</h1></div></div><section class="container"><div class="service-page-demo"><h2>🔍 Leak Detection & Repair</h2><p>Advanced acoustic & thermal imaging to find hidden leaks.</p><a href="#" onclick="showPage('contact'); return false;" class="btn">Schedule leak detection</a></div></section></div>
+
+<!-- Footer -->
+<footer>
+  <div class="container footer-grid">
+    <div><h3 style="color:white;">RapidFlow™</h3><p>24/7 plumbing & drain cleaning in Dallas. Licensed & insured.</p></div>
+    <div><h4 style="color:white;">Quick links</h4><a href="#" onclick="showPage('home'); return false;">Home</a><a href="#" onclick="showPage('services'); return false;">Services</a><a href="#" onclick="showPage('testimonials'); return false;">Reviews</a><a href="#" onclick="showPage('contact'); return false;">Contact</a></div>
+    <div><h4 style="color:white;">Services</h4><a href="#" onclick="showServicePage('drain-cleaning'); return false;">Drain cleaning</a><a href="#" onclick="showServicePage('emergency-plumbing'); return false;">Emergency</a><a href="#" onclick="showServicePage('sewer-repair'); return false;">Sewer repair</a><a href="#" onclick="showServicePage('water-heater'); return false;">Water heater</a></div>
+    <div><h4 style="color:white;">Contact</h4><p>📞 <a href="tel:+12145550198">(214) 555-0198</a><br>📧 service@rapidflowplumbing.com<br>📍 Dallas, TX</p></div>
+  </div>
+  <div class="container" style="text-align:center; margin-top:40px; border-top:1px solid #334155; padding-top:20px;">© 2025 RapidFlow Drain & Plumbing. All rights reserved. SEO optimized plumbing website.</div>
+</footer>
+
+<!-- JavaScript for page switching -->
+<script>
+  // show selected page, hide others
+  function showPage(pageId) {
+    // list of all top-level page divs
+    const pages = ['home-page', 'about-page', 'services-page', 'testimonials-page', 'areas-page', 'blog-page', 'contact-page',
+                   'drain-cleaning-page', 'emergency-plumbing-page', 'sewer-repair-page', 'water-heater-page', 'leak-detection-page'];
+    pages.forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.classList.add('hidden');
+    });
+    // special: service pages can be called via showServicePage, but also handle main pages
+    const target = document.getElementById(pageId + '-page');
+    if (target) target.classList.remove('hidden');
+    else { // fallback home
+      document.getElementById('home-page').classList.remove('hidden');
+    }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function showServicePage(service) {
+    // hide all main pages, then show the specific service page
+    const pages = ['home-page', 'about-page', 'services-page', 'testimonials-page', 'areas-page', 'blog-page', 'contact-page',
+                   'drain-cleaning-page', 'emergency-plumbing-page', 'sewer-repair-page', 'water-heater-page', 'leak-detection-page'];
+    pages.forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.classList.add('hidden');
+    });
+    document.getElementById(service + '-page').classList.remove('hidden');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  // initial: show home
+  document.addEventListener('DOMContentLoaded', () => {
+    showPage('home');
+  });
+</script>
+<style>.hidden { display: none; }</style>
+</body>
+</html>
